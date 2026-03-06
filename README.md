@@ -28,6 +28,21 @@ npm run dev
 
 Open [http://localhost:3001](http://localhost:3001) in your browser to see the fullstack application.
 
+## Environment Variables
+
+Create a `.env` file in the project root for server-only API settings:
+
+```bash
+DRAMABOX_BASE_URL=https://dramabox.sansekai.my.id
+DRAMABOX_TIMEOUT_MS=10000
+NUXT_PUBLIC_SITE_URL=http://localhost:3001
+```
+
+`DRAMABOX_BASE_URL` is used only on the server side so the upstream API is hidden from browser requests.
+You can set it to:
+- `https://dramabox.sansekai.my.id`
+- or even `https://dramabox.sansekai.my.id/api/dramabox/vip` (it will be normalized automatically).
+
 ## Git Hooks and Formatting
 
 - Format and lint fix: `npm run check`

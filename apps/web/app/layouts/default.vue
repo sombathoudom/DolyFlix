@@ -1,9 +1,9 @@
 <script setup></script>
 
 <template>
-  <div class="grid grid-rows-[auto_1fr] h-svh">
+  <div class="app-shell grid min-h-svh grid-rows-[auto_1fr]">
     <Header />
-    <UMain>
+    <UMain class="overflow-x-clip">
       <slot />
     </UMain>
   </div>
