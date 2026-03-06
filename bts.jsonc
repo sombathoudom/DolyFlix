@@ -1,0 +1,31 @@
+// Better-T-Stack
+//
+// Website: https://www.better-t-stack.dev/
+// Stack Builder: https://www.better-t-stack.dev/new
+// Analytics: https://www.better-t-stack.dev/analytics
+// Showcase: https://www.better-t-stack.dev/showcase
+// Sponsor: https://github.com/sponsors/AmanVarshney01
+//
+// Add new addons with: npx create-better-t-stack add
+// This file is safe to delete
+
+{
+  "$schema": "https://r2.better-t-stack.dev/schema.json",
+  "version": "3.22.1",
+  "createdAt": "2026-03-06T08:39:29.390Z",
+  "reproducibleCommand": "npx create-better-t-stack@latest nuxt-ts-movie --frontend nuxt --backend self --runtime none --database none --orm none --api orpc --auth none --payments none --addons biome skills starlight --examples none --db-setup none --web-deploy none --server-deploy none --git --package-manager npm --install",
+  "database": "none",
+  "orm": "none",
+  "backend": "self",
+  "runtime": "none",
+  "frontend": ["nuxt"],
+  "addons": ["biome", "skills", "starlight"],
+  "examples": [],
+  "auth": "none",
+  "payments": "none",
+  "packageManager": "npm",
+  "dbSetup": "none",
+  "api": "orpc",
+  "webDeploy": "none",
+  "serverDeploy": "none",
+}

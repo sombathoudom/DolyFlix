@@ -1,0 +1,3 @@
+{
+  "extends": "@nuxt-ts-movie/config/tsconfig.base.json"
+}

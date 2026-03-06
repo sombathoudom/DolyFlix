@@ -1,0 +1,38 @@
+{
+  "name": "web",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare"
+  },
+  "dependencies": {
+    "@nuxt-ts-movie/api": "*",
+    "@nuxt-ts-movie/env": "*",
+    "@nuxt/content": "^3.7.1",
+    "@nuxt/ui": "4.2.1",
+    "@nuxtjs/mdc": "^0.17.4",
+    "@orpc/client": "^1.12.2",
+    "@orpc/openapi": "^1.12.2",
+    "@orpc/server": "^1.12.2",
+    "@orpc/tanstack-query": "^1.12.2",
+    "@orpc/zod": "^1.12.2",
+    "@tanstack/vue-query": "^5.90.2",
+    "@vue/devtools-api": "^8.0.5",
+    "dotenv": "^17.2.2",
+    "nuxt": "^4.1.2",
+    "vue": "^3.5.21",
+    "vue-router": "^4.5.1",
+    "zod": "^4.1.13"
+  },
+  "devDependencies": {
+    "@iconify-json/lucide": "^1.2.57",
+    "@nuxt-ts-movie/config": "*",
+    "@tanstack/vue-query-devtools": "^5.90.2",
+    "tailwindcss": "^4.1.13",
+    "typescript": "^5"
+  }
+}
